@@ -3,27 +3,27 @@
 **Applied AI & Software Development**  
 India | [Portfolio](https://durvv.com) | [LinkedIn](https://www.linkedin.com/in/durvankurc/)
 
----
-
-I build and explore software across applied AI, machine learning, and web development. My projects range from monitoring LLM behavior under uncertainty to document extraction, regression modeling, and browser-based developer tools. I'm interested in making AI systems easier to inspect, evaluate, and use.
+I build software across applied AI, evaluation, and web apps. I care about systems that show their evidence, keep a human in the loop, and say when they do not know.
 
 ## Projects
 
-- **[AI-Native Engineering](https://github.com/Durvankur4/ai-native-engineering)**: Research into monitoring LLM behavior under uncertainty. The prototype considers signals such as response quality, semantic drift, latency, and errors, and explores when to accept, investigate, or reject behavior. Experiments use simulated data and simplified assumptions.
-- **[Verity Evidence Extraction](https://github.com/Durvankur4/esg-software-for-sustainablility-reporting)**: A Next.js MVP that uses Mistral vision to extract structured information from electricity bills and fuel receipts. Users review and correct the extracted fields before exporting JSON or CSV.
-- **[Citrine](https://github.com/Durvankur4/Citrine)**: An early-stage collection of browser-local utilities, including JSON formatting, UUID generation, QR codes, and regex testing.
+- **[Research Agent](https://github.com/Durvankur4/Research_agent)**: Searches the web, scores each source in Python, and answers only from evidence that passes a proof bar. If the evidence stays weak, it abstains.
+- **[RAG Evaluation System with DeepEval](https://github.com/Durvankur4/RAG_Evaluation_System_With_DeepEval)**: Local pipeline that indexes a PDF, answers a fixed question set with Ollama, and scores retrieval and answers separately with DeepEval.
+- **[Verity](https://github.com/Durvankur4/esg-software-for-sustainablility-reporting)**: Next.js app that extracts energy data from electricity bills and fuel receipts, then requires a human review before JSON or CSV export.
+- **[Cold-Chain Logistics FDE](https://github.com/Durvankur4/cold_chain_logistics_FDE)**: Team prototype where a LangGraph agent investigates refrigerated-fleet incidents using SQL Server, weather, and operating procedures.
+- **[AI-Native Engineering](https://github.com/Durvankur4/ai-native-engineering)**: Research prototype for monitoring black-box LLM APIs under uncertainty and deciding whether to accept, investigate, or reject observed behavior.
+- **[Citrine](https://github.com/Durvankur4/Citrine)**: Browser-local developer utilities, including JSON formatting, UUID generation, QR codes, and regex testing.
 
 ## More work
 
 - [Python core knowledge](https://github.com/Durvankur4/python_core_knowledge)
+- [Portfolio source](https://github.com/Durvankur4/portfolio-1)
 
-## Skills & interests
+## Skills and interests
 
-- **AI & machine learning:** LLM monitoring, document extraction, regression, model evaluation
-- **Languages & web:** Python, JavaScript, React, Next.js
+- **AI and machine learning:** LLM monitoring, document extraction, RAG evaluation, regression
+- **Languages and web:** Python, JavaScript, TypeScript, React, Next.js
 - **Data tools:** pandas, NumPy, Matplotlib, Jupyter Notebook
 - **Other:** Git, browser-based tools, human review workflows
 
----
-
-Connect with me on [LinkedIn](https://www.linkedin.com/in/durvankurc/)
+Connect on [LinkedIn](https://www.linkedin.com/in/durvankurc/).
