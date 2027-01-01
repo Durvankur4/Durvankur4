@@ -3,7 +3,7 @@
 **AI Engineer**  
 Pune, India | [Portfolio](https://durvv.com) | [LinkedIn](https://www.linkedin.com/in/durvankurc/) | [X](https://x.com/durvankurx)
 
-I train machine learning models and build the APIs and interfaces around them. I work in Python and TypeScript, and I am looking for an AI or ML engineering role, ideally at a startup.
+I train machine learning models and build systems and interfaces around them. I work in Python and TypeScript, and I am looking for an AI or ML engineering role, ideally at a startup.
 
 Computer Engineering, JSPM's BSIOTR. Expected graduation May 2027.
 
